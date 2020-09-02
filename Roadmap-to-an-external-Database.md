@@ -48,7 +48,7 @@ database name = printjobhistory_database
 user = Olli
 password = illO
 ```
-
+see https://medium.com/analytics-vidhya/getting-started-with-postgresql-using-docker-compose-34d6b808c47c
 
 # Images
 ![SettingsDialog](https://raw.githubusercontent.com/OllisGit/OctoPrint-PrintJobHistory/master/wiki-images/settingsdialog-storage.png)
