@@ -5,22 +5,22 @@ The following tasks describe the way which is needed to use external databases
 - [x] Implement Database-Settings dialog
   - [ ] Fix ResetSettingsUtils.js to support nested properties
 
-- [ ] Modify database model
+- [x] Modify database model
 
 - [ ] Handle concurrent user modifications
-  - [ ] Add version columns and implement "OptimisticLockException", last user wins!
+  - [x] Add version columns and implement "OptimisticLockException", last user wins!
   - [ ] Send version number to frontend
 
 
 - [ ] Upgrade mechanism
-  - [ ] On startup: check which database scheme is used in external DB. Ask user what to do, show him the 'Alter-Script' -> disable Plugin if not matched! All OP-Server needs to be used the same DB Scheme Version
+  - [x] On startup: check which database scheme is used in external DB. Ask user what to do, show him the 'Alter-Script' -> disable Plugin if not matched! All OP-Server needs to be used the same DB Scheme Version
 
-- [ ] Support of mySql (starting with postgres)
+- [x] Support of postgres 
+- [ ] Support of mySql 
 
 
 # Ideas
 - [ ] ...
-
 
 
 # Datamodel
