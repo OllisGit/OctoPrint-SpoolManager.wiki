@@ -31,9 +31,8 @@ The following tasks describe the way which is needed to use external databases
     - flowRateCompensation, type: integer
     - bedTemperature, type: integer
     - enclosureTemperature: type: integer
+- Add "spoolStorageLocation": String
 - OP instance name, really needed?
-
-
 
 
 # How To
