@@ -22,6 +22,8 @@
 > - use a prefix to the variable name like own_ (example own_myfield) as the named content could be overwritten in future development
 > - be careful with foreign keys as they could break things
 
+***
+
 ### Vendor specific
 ```python
 # Lieferant
