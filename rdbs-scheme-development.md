@@ -36,7 +36,7 @@ class SpoolVendor(BaseModel):
     noteDeltaFormat = TextField(null=True)
     noteHtml = TextField(null=True)
     originator = FixedCharField(null=True,max_length=16)
-    updated = TimestampField(resolution=4,default=datetime.datetime.now)
+    updated = DateTimeField(constraints=[SQL('DEFAULT CURRENT_TIMESTAMP')])
     created = DateTimeField(constraints=[SQL('DEFAULT CURRENT_TIMESTAMP')])
 ```
 ### Brand specific
@@ -51,8 +51,8 @@ class SpoolBrand(BaseModel):
     noteDeltaFormat = TextField(null=True)
     noteHtml = TextField(null=True)
     originator = FixedCharField(null=True,max_length=16)
-    updated = TimestampField(resolution=4,default=datetime.datetime.now)
-    created = DateTimeField(default=datetime.datetime.now)
+    updated = DateTimeField(constraints=[SQL('DEFAULT CURRENT_TIMESTAMP')])
+    created = DateTimeField(constraints=[SQL('DEFAULT CURRENT_TIMESTAMP')])
 ```
 ### Filament type specific
 ```python
@@ -79,8 +79,8 @@ class SpoolFilament(BaseModel):
     noteDeltaFormat = TextField(null=True)
     noteHtml = TextField(null=True)
     originator = FixedCharField(null=True,max_length=16)
-    updated = TimestampField(resolution=4,default=datetime.datetime.now)
-    created = DateTimeField(default=datetime.datetime.now)
+    updated = DateTimeField(constraints=[SQL('DEFAULT CURRENT_TIMESTAMP')])
+    created = DateTimeField(constraints=[SQL('DEFAULT CURRENT_TIMESTAMP')])
 ```
 ### Spool specific (preset comes from SpoolFilament)
 ```python
@@ -125,8 +125,8 @@ class Spool(BaseModel):
     noteHtml = TextField(null=True)
     spoolStorageLocation = FixedCharField(max_length=64,default='offline') # mounted on printer(name) or offline
     originator = FixedCharField(null=True,max_length=16)
-    updated = TimestampField(resolution=4,default=datetime.datetime.now)
-    created = DateTimeField(default=datetime.datetime.now)
+    updated = DateTimeField(constraints=[SQL('DEFAULT CURRENT_TIMESTAMP')])
+    created = DateTimeField(constraints=[SQL('DEFAULT CURRENT_TIMESTAMP')])
 ```
 ### Consumption specific
 ```python
@@ -140,5 +140,5 @@ class SpoolHistory(BaseModel):
     usedWeight = FloatField(null=True)
     usedLength = FloatField(null=True)
     originator = FixedCharField(null=True,max_length=16)
-    created = DateTimeField(default=datetime.datetime.now)
+    created = DateTimeField(constraints=[SQL('DEFAULT CURRENT_TIMESTAMP')])
 ```
