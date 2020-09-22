@@ -20,7 +20,7 @@ The following tasks describe the way which is needed to use external databases
 
 
 # Ideas
-- [RDBS Entwurf]
+- [RDBS Entwurf](https://github.com/OllisGit/OctoPrint-SpoolManager/wiki/rdbs-scheme-development)
 - [ ] ...
 
 # How To
