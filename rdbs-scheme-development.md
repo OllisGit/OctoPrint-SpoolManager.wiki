@@ -12,7 +12,7 @@
 > - version: simply incremented on updates
 > - updated: last Update
 > - created: record created on
-> - originator: could be user, function or other explanatory short text
+> - originator: could be user, function, print model or other (internal) explanatory short text
 * Journal/History tables are missing some of the before mentioned as they are only being created (and deleted when the master records goes away)
 > - no version
 > - no updated
