@@ -23,7 +23,7 @@ The following tasks describe the way which is needed to use external databases
 - [RDBS Entwurf](https://github.com/OllisGit/OctoPrint-SpoolManager/wiki/rdbs-scheme-development)
 
 Development will try to support the most common db products besides sqlite (atow: postgresql, mysql and mariadb)
-Available Fields (lowest common denominator)
+## Available Fields (lowest common denominator)
 
 | Field Type  | Sqlite  | Postgresql  | mysql  | Special |
 |---|---|---|---|---|
