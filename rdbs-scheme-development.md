@@ -30,7 +30,7 @@
 class SpoolVendor(BaseModel):
     vendor_id = AutoField()
     active = BooleanField(default=1)
-    version = SmallIntegerField()
+    version = SmallIntegerField(null=True)
     vendor = FixedCharField(max_length=45,unique=True) # was purchasedFrom
     noteText = TextField(null=True)
     noteDeltaFormat = TextField(null=True)
@@ -45,7 +45,7 @@ class SpoolVendor(BaseModel):
 class SpoolBrand(BaseModel):
     brand_id = AutoField()
     active = BooleanField(default=1)
-    version = SmallIntegerField()
+    version = SmallIntegerField(null=True)
     brandName = FixedCharField(max_length=45,unique=True)
     noteText = TextField(null=True)
     noteDeltaFormat = TextField(null=True)
@@ -60,7 +60,7 @@ class SpoolBrand(BaseModel):
 class SpoolFilament(BaseModel):
     filament_id = AutoField()
     active = BooleanField(default=1)
-    version = SmallIntegerField()
+    version = SmallIntegerField(null=True)
     material = FixedCharField(max_length=12,null=True,index=True)
     density = FloatField(null=True)
     diameter = FloatField(null=True)
@@ -88,7 +88,7 @@ class SpoolFilament(BaseModel):
 class Spool(BaseModel):
     spool_id = AutoField()
     active = BooleanField(default=1)
-    version = SmallIntegerField()
+    version = SmallIntegerField(null=True)
     vendor_id = ForeignKeyField(SpoolVendor,on_delete='RESTRICT',on_update='NO ACTION')
     brand_id = ForeignKeyField(SpoolBrand,on_delete='RESTRICT',on_update='NO ACTION')
     filament_id = ForeignKeyField(SpoolFilament,on_delete='RESTRICT',on_update='NO ACTION')
