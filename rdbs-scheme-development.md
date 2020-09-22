@@ -128,6 +128,9 @@ class Spool(BaseModel):
     updated = DateTimeField(constraints=[SQL('DEFAULT CURRENT_TIMESTAMP')])
     created = DateTimeField(constraints=[SQL('DEFAULT CURRENT_TIMESTAMP')])
 ```
+Rules:
+* spoolStorageLocation: Should be a Printer device name taken from settings, if selected.
+
 ### Consumption specific
 ```python
 # Rollen Historie
