@@ -16,10 +16,10 @@
 * Journal/History tables are missing some of the before mentioned as they are only being created (and deleted when the master records goes away)
 > - no version
 > - no updated
-* Fields which could be easily computed as not meant for storage (like f.e. percent values)
-* Note especially for external tables as they could be extended:
+* Fields which could be easily computed are not meant for storage (like f.e. percent values)
+* Note especially for the external tables as they could be extended:
 > - talk to development before implementing ;)
-> - use a prefix to the var name like own_ (example own_myfield) as the named content could be overwritten in future
+> - use a prefix to the variable name like own_ (example own_myfield) as the named content could be overwritten in future development
 > - be careful with foreign keys as they could break things
 
 ### Vendor specific
