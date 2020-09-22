@@ -13,7 +13,7 @@
 > - updated: last Update
 > - created: record created on
 > - originator: could be user, function or other explanatory short text
-* Journal/History tables are missing some as they are only being created (and deleted when the master records goes away)
+* Journal/History tables are missing some of the before mentioned as they are only being created (and deleted when the master records goes away)
 > - no version
 > - no updated
 * Fields which could be easily computed as not meant for storage (like f.e. percent values)
