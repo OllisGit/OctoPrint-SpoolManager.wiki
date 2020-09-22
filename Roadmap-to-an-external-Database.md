@@ -21,6 +21,37 @@ The following tasks describe the way which is needed to use external databases
 
 # Ideas
 - [RDBS Entwurf](https://github.com/OllisGit/OctoPrint-SpoolManager/wiki/rdbs-scheme-development)
+
+Development will try to support the most common db products besides sqlite (atow: postgresql, mysql and mariadb)
+Available Fields (lowest common denominator)
+
+| Field Type  | Sqlite  | Postgresql  | mysql  | Special |
+|---|---|---|---|---|
+|AutoField |	integer |	serial |	integer | |
+|BigAutoField |	integer |	bigserial |	bigint | |
+|IntegerField |	integer |	integer |	integer | |
+|BigIntegerField 	| integer |	bigint |	bigint | |
+|SmallIntegerField |	integer |	smallint |smallint | |
+|FloatField |	real |	real |	real | |
+|DoubleField |	real |	double precision |	double precision | |
+|DecimalField |	decimal |	numeric |	numeric | max_digits, decimal_places, auto_round, rounding |
+|CharField |	varchar |	varchar |	varchar | max_length |
+|FixedCharField |	char |	char |	char | max_length |
+|TextField 	| text |	text |	text | |
+|BlobField |	blob |	bytea |	blob | |
+|BitField 	|integer |	bigint |	bigint | |
+|BigBitField 	|blob |	bytea |	blob | |
+|UUIDField 	|text |	uuid |	varchar(40) | |
+|BinaryUUIDField 	|blob |	bytea |	varbinary(16) | |
+|DateTimeField 	|datetime |	timestamp |	datetime | formats | |
+|DateField 	|date |	date |	date | formats | |
+|TimeField 	|time |	time |	time | formats | |
+|TimestampField |	integer |	integer |	integer | resolution, utc |
+|IPField 	|integer |	bigint |	bigint | |
+|BooleanField |	integer |	boolean |	bool | |
+|ForeignKeyField 	|integer |	integer |	integer | model, field, backref, on_delete, on_update, deferrable lazy_load |
+
+- Special values: default, choices, constraints, null
 - [ ] ...
 
 # How To
