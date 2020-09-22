@@ -38,7 +38,7 @@ class SpoolBrand(BaseModel):
     updated = TimestampField(resolution=4,default=datetime.datetime.now)
     created = DateTimeField(default=datetime.datetime.now)
 ```
-### Filamentgruppe
+### Filament type specific
 ```python
 # Filamentart (auch Template)
 class SpoolFilament(BaseModel):
