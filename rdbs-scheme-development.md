@@ -92,7 +92,7 @@ class Spool(BaseModel):
     vendor_id = ForeignKeyField(SpoolVendor,on_delete='RESTRICT',on_update='NO ACTION')
     brand_id = ForeignKeyField(SpoolBrand,on_delete='RESTRICT',on_update='NO ACTION')
     filament_id = ForeignKeyField(SpoolFilament,on_delete='RESTRICT',on_update='NO ACTION')
-    displayName = FixedCharField(max_length=64,null=True,index=True)
+    displayName = FixedCharField(max_length=64,null=True,unique=True)
     colorName = FixedCharField(max_length=24,null=True,index=True)
     color = FixedCharField(max_length=12,null=True)
     labels = TextField(null=True)
