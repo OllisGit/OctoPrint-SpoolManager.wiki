@@ -6,9 +6,16 @@
 > - flowRateCompensation, type: integer
 > - bedTemperature, type: integer
 > - enclosureTemperature: type: integer
+* Master records have a common subset of fields for maintenance issues
+> - a record id (id is unique within table)
+> - a active field (deletions change to 0 for inactive state due to foreign keys)
+> - a version field (simply incremented on updates)
+> - a updated field (last Update)
+> - a created field (record created on)
+> - a originator Field (could be user, function or other explanatory short text)
+* Journal/History tables are missing the version and updated field as they are only being created (and deleted when the master records goes away)
 
 ### Vendor specific
-
 ```python
 # Lieferant
 class SpoolVendor(BaseModel):
