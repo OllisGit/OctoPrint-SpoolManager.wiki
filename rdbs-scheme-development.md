@@ -6,14 +6,21 @@
 > - flowRateCompensation, type: integer
 > - bedTemperature, type: integer
 > - enclosureTemperature: type: integer
-* Master records have a common subset of fields for maintenance issues
-> - a record id (id is unique within table)
-> - a active field (deletions change to 0 for inactive state due to foreign keys)
-> - a version field (simply incremented on updates)
-> - a updated field (last Update)
-> - a created field (record created on)
-> - a originator Field (could be user, function or other explanatory short text)
-* Journal/History tables are missing the version and updated field as they are only being created (and deleted when the master records goes away)
+* Master records have a common subset of fields for maintenance issues:
+> - record_id: id is unique within table
+> - active: deletions change to 0 for inactive state due to foreign keys
+> - version: simply incremented on updates
+> - updated: last Update
+> - created: record created on
+> - originator: could be user, function or other explanatory short text
+* Journal/History tables are missing some as they are only being created (and deleted when the master records goes away)
+> - no version
+> - no updated
+* Fields which could be easily computed as not meant for storage (like f.e. percent values)
+* Note especially for external tables as they could be extended:
+> - talk to development before implementing ;)
+> - use a prefix to the var name like own_ (example own_myfield) as the named content could be overwritten in future
+> - be careful with foreign keys as they could break things
 
 ### Vendor specific
 ```python
