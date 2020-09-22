@@ -19,7 +19,7 @@ class SpoolVendor(BaseModel):
     noteText = TextField(null=True)
     noteDeltaFormat = TextField(null=True)
     noteHtml = TextField(null=True)
-    updater = FixedCharField(max_length=16)
+    originator = FixedCharField(max_length=16)
     updated = TimestampField(resolution=4,default=datetime.datetime.now)
     created = DateTimeField(constraints=[SQL('DEFAULT CURRENT_TIMESTAMP')])
 ```
@@ -34,7 +34,7 @@ class SpoolBrand(BaseModel):
     noteText = TextField(null=True)
     noteDeltaFormat = TextField(null=True)
     noteHtml = TextField(null=True)
-    updater = FixedCharField(max_length=16)
+    originator = FixedCharField(max_length=16)
     updated = TimestampField(resolution=4,default=datetime.datetime.now)
     created = DateTimeField(default=datetime.datetime.now)
 ```
@@ -62,7 +62,7 @@ class SpoolFilament(BaseModel):
     noteText = TextField(null=True)
     noteDeltaFormat = TextField(null=True)
     noteHtml = TextField(null=True)
-    updater = FixedCharField(max_length=16)
+    originator = FixedCharField(max_length=16)
     updated = TimestampField(resolution=4,default=datetime.datetime.now)
     created = DateTimeField(default=datetime.datetime.now)
 ```
@@ -108,7 +108,7 @@ class Spool(BaseModel):
     noteDeltaFormat = TextField(null=True)
     noteHtml = TextField(null=True)
     spoolStorageLocation = FixedCharField(max_length=64,default='offline') # mounted on printer(name) or offline
-    updater = FixedCharField(max_length=16)
+    originator = FixedCharField(max_length=16)
     updated = TimestampField(resolution=4,default=datetime.datetime.now)
     created = DateTimeField(default=datetime.datetime.now)
 ```
