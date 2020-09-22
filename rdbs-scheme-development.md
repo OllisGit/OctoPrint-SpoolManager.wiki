@@ -123,6 +123,6 @@ class SpoolHistory(BaseModel):
     # in g
     usedWeight = FloatField(null=True)
     usedLength = FloatField(null=True)
-    creator = FixedCharField(max_length=16)
+    originator = FixedCharField(max_length=16)
     created = DateTimeField(default=datetime.datetime.now)
 ```
