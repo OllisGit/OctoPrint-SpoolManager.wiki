@@ -1,14 +1,14 @@
 ## Datamodel
 ### Adjust the model
 
-    Add "version" column. Type "integer". Timestamp for updated not usefull, because each OP-Server could be a differnt clock
-        Add addition columns for other features (not relevant for external DB), see Issue tracker:
-            tolerance, type: float
-            flowRateCompensation, type: integer
-            bedTemperature, type: integer
-            enclosureTemperature: type: integer
-    Add "spoolStorageLocation": String
-    OP instance name, really needed?
+* Add "version" column. Type "integer". Timestamp for updated not usefull, because each OP-Server could be a differnt clock
+* Add addition columns for other features (not relevant for external DB), see Issue tracker:
+> - tolerance, type: float
+> - flowRateCompensation, type: integer
+> - bedTemperature, type: integer
+> - enclosureTemperature: type: integer
+* Add "spoolStorageLocation": String
+* OP instance name, really needed?
 
 ### Vendor specific
 
@@ -110,7 +110,7 @@ class Spool(BaseModel):
     noteText = TextField(null=True)
     noteDeltaFormat = TextField(null=True)
     noteHtml = TextField(null=True)
-    storedOn = FixedCharField(max_length=64,default='offline') # mounted on printer(name) or offline
+    spoolStorageLocation = FixedCharField(max_length=64,default='offline') # mounted on printer(name) or offline
     updater = FixedCharField(max_length=16)
     updated = TimestampField(resolution=4,default=datetime.datetime.now)
     created = DateTimeField(default=datetime.datetime.now)
@@ -121,12 +121,11 @@ class Spool(BaseModel):
 class SpoolHistory(BaseModel):
     consum_id = AutoField()
     spool_id = ForeignKeyField(Spool,on_delete='CASCADE',on_update='NO ACTION')
-    storedOn = FixedCharField(max_length=64,null=True)
+    spoolStorageLocation = FixedCharField(max_length=64,null=True)
     flowRateCompensation = IntegerField(null=True) #since V3
     # in g
     usedWeight = FloatField(null=True)
     usedLength = FloatField(null=True)
-
     updater = FixedCharField(max_length=16)
     updated = TimestampField(resolution=4,default=datetime.datetime.now)
     created = DateTimeField(default=datetime.datetime.now)
