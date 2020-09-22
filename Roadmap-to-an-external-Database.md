@@ -20,20 +20,8 @@ The following tasks describe the way which is needed to use external databases
 
 
 # Ideas
+- [RDBS Entwurf]
 - [ ] ...
-
-
-# Datamodel
-## Adjust the model
-- Add "version" column. Type "integer". Timestamp for updated not usefull, because each OP-Server could be a differnt clock
-  - Add addition columns for other features (not relevant for external DB), see Issue tracker:
-    - tolerance, type: float
-    - flowRateCompensation, type: integer
-    - bedTemperature, type: integer
-    - enclosureTemperature: type: integer
-- Add "spoolStorageLocation": String
-- OP instance name, really needed?
-
 
 # How To
 ## Setup PostgresDB via docker
