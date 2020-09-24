@@ -89,7 +89,7 @@ For docker MariaDB read [Installing and Using MariaDB via Docker](https://mariad
 apt install default-mysql-server
 ```
 ### Common within OctoPrint System
-The mysql driver has to be installed for connections.
+The Python mysql driver has to be installed for these connections.
 ```sh
 # cd to your active (v)env
 pip(3)? install pymysql
