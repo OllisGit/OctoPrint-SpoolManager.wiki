@@ -76,15 +76,18 @@ see https://medium.com/analytics-vidhya/getting-started-with-postgresql-using-do
 
 It makes no difference whether you choose MariaDB od MySQL and the picture above is self-explanatory, only the port deviates by default to 3306.
 
-### SNAP
+#### SNAP
 See [Debian installing snap](https://snapcraft.io/docs/installing-snap-on-debian) and select a snap package for [mysql](https://github.com/mysql/mysql-snap)
 
-### DOCKER
+#### DOCKER
 For docker MariaDB read [Installing and Using MariaDB via Docker](https://mariadb.com/kb/en/installing-and-using-mariadb-via-docker/), for MySQL read [MySQL Docker Container Tutorial](https://phoenixnap.com/kb/mysql-docker-container)
 
-### OctoPrint System
+#### Debian native
+```sh
+apt install default-mysql-server
+```
+### Common within OctoPrint System
 ```sh
 # cd to your active (v)env
 pip3 install pymysql
 ```
-
