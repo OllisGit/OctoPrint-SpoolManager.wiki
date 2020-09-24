@@ -70,3 +70,14 @@ see https://medium.com/analytics-vidhya/getting-started-with-postgresql-using-do
 
 # Images
 ![SettingsDialog](https://raw.githubusercontent.com/OllisGit/OctoPrint-PrintJobHistory/master/wiki-images/settingsdialog-storage.png)
+
+***
+## Setup MySQL via snap
+
+see [Debian installing snap](https://snapcraft.io/docs/installing-snap-on-debian)
+select a snap package for [mysql](https://github.com/mysql/mysql-snap)
+
+```sh
+# cd to your active (v)env
+pip3 install pymysql
+```
