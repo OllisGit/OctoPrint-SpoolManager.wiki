@@ -74,7 +74,7 @@ see https://medium.com/analytics-vidhya/getting-started-with-postgresql-using-do
 ***
 ## Setup MySQL 
 
-It makes no difference whether you choose MariaDB od MySQL and the picture above is self-explanatory, only the port deviates by default to 3306.
+It makes no difference whether you choose MariaDB or MySQL and the picture above is self-explanatory, only the port deviates by default to 3306.
 
 #### SNAP
 See [Debian installing snap](https://snapcraft.io/docs/installing-snap-on-debian) and select a snap package for [mysql](https://github.com/mysql/mysql-snap)
