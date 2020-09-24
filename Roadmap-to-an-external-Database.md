@@ -72,7 +72,7 @@ see https://medium.com/analytics-vidhya/getting-started-with-postgresql-using-do
 ![SettingsDialog](https://raw.githubusercontent.com/OllisGit/OctoPrint-PrintJobHistory/master/wiki-images/settingsdialog-storage.png)
 
 ***
-## Setup MySQL 
+## Setup MariaDB/MySQL 
 
 It makes no difference whether you choose MariaDB or MySQL and the picture above is self-explanatory, only the port deviates by default to 3306. You can use any remote DB System, as long as your Firewall/Access rules allow your connection. If you want a local installation choose any of the following methods.
 
