@@ -74,7 +74,9 @@ see https://medium.com/analytics-vidhya/getting-started-with-postgresql-using-do
 ***
 ## Setup MySQL 
 
-It makes no difference whether you choose MariaDB or MySQL and the picture above is self-explanatory, only the port deviates by default to 3306.
+It makes no difference whether you choose MariaDB or MySQL and the picture above is self-explanatory, only the port deviates by default to 3306. You can use any remote DB System, as long as your Firewall/Access rules allow your connection. If you want a local installation choose any of the following methods.
+
+Finally continue with the Common OctoPrint part below.
 
 #### SNAP
 See [Debian installing snap](https://snapcraft.io/docs/installing-snap-on-debian) and select a snap package for [mysql](https://github.com/mysql/mysql-snap)
