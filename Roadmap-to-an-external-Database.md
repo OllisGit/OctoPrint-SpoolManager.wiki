@@ -89,5 +89,5 @@ apt install default-mysql-server
 ### Common within OctoPrint System
 ```sh
 # cd to your active (v)env
-pip3 install pymysql
+pip(3)? install pymysql
 ```
