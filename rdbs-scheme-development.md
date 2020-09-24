@@ -24,6 +24,8 @@
 
 ***
 
+Status: Draft
+
 ### Vendor specific
 ```python
 # Lieferant
