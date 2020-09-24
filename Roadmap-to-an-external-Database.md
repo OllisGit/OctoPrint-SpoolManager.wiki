@@ -72,12 +72,19 @@ see https://medium.com/analytics-vidhya/getting-started-with-postgresql-using-do
 ![SettingsDialog](https://raw.githubusercontent.com/OllisGit/OctoPrint-PrintJobHistory/master/wiki-images/settingsdialog-storage.png)
 
 ***
-## Setup MySQL via snap
+## Setup MySQL 
 
-see [Debian installing snap](https://snapcraft.io/docs/installing-snap-on-debian)
-select a snap package for [mysql](https://github.com/mysql/mysql-snap)
+It makes no difference whether you choose MariaDB od MySQL and the picture above is self-explanatory, only the port deviates by default to 3306.
 
+### SNAP
+See [Debian installing snap](https://snapcraft.io/docs/installing-snap-on-debian) and select a snap package for [mysql](https://github.com/mysql/mysql-snap)
+
+### DOCKER
+For docker MariaDB read [Installing and Using MariaDB via Docker](https://mariadb.com/kb/en/installing-and-using-mariadb-via-docker/), for MySQL read [MySQL Docker Container Tutorial](https://phoenixnap.com/kb/mysql-docker-container)
+
+### OctoPrint System
 ```sh
 # cd to your active (v)env
 pip3 install pymysql
 ```
+
