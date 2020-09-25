@@ -1,37 +1,35 @@
 ## Datamodel
 ### Adjust the model
 
-* Add addition columns for other features (not relevant for external DB?), see Issue tracker:
-> - tolerance, type: float
-> - flowRateCompensation, type: integer
-> - bedTemperature, type: integer
-> - enclosureTemperature: type: integer
 * Master records have a common subset of fields for maintenance issues:
-> - record_id: id is unique within table
-> - active: deletions change to 0 for inactive state due to foreign keys
-> - version: simply incremented on updates
-> - updated: last Update
-> - created: record created on
-> - originator: could be user, function, print model or other (internal) explanatory short text
+  * record_id: id is unique within table **Olli: Difference between database_id or Id?**
+  * active: deletions change to 0 for inactive state due to foreign keys. **Olli: Do we really need this?**
+  * version: simply incremented on updates
+  * updated: last Update
+  * created: record created on
+  * originator: could be user, function, print model or other (internal) explanatory short text **Olli: Do we really need this?**
+
 * Journal/History tables are missing some of the before mentioned as they are only being created (and deleted when the master records goes away)
-> - no version
-> - no updated
+**Olli: Unclear**
+  * no version
+  *  no updated
 * Fields which could be easily computed are not meant for storage (like f.e. percent values)
 * Note especially for the external tables as they could be extended:
-> - talk to development before implementing ;)
-> - use a prefix to the variable name like own_ (example own_myfield) as the named content could be overwritten in future development
-> - be careful with foreign keys as they could break things
+  * talk to development before implementing ;)
+  * use a prefix to the variable name like own_ (example own_myfield) as the named content could be overwritten in future development **Olli: Who do mean? From my perpective the "spo_tabels" were tottaly controlled by the plugin, additional columns were "enemies" **
+  * be careful with foreign keys as they could break things
 
 ***
 
 Status: Draft - convert existing data to common DB systems
 
+@@@@@@ continue @@@@@@
 ### Vendor specific
 ```python
 # Lieferant
 class SpoolVendor(BaseModel):
-    vendor_id = AutoField()
-    active = BooleanField(default=1)
+    vendor_id = AutoField() **Olli: database_id?**
+    active = BooleanField(default=1) **Olli: see above?**
     version = SmallIntegerField(null=True)
     vendor = FixedCharField(max_length=45,unique=True) # was purchasedFrom
     noteText = TextField(null=True)
