@@ -51,6 +51,7 @@ Development will try to support the most common db products besides sqlite (atow
 |BooleanField |	integer |	boolean |	bool | |
 |ForeignKeyField 	|integer |	integer |	integer | model, field, backref, on_delete, on_update, deferrable lazy_load |
 
+see http://docs.peewee-orm.com/en/latest/peewee/models.html
 - Special values: default, choices, constraints, null
 - [ ] ...
 
@@ -67,9 +68,6 @@ user = Olli
 password = illO
 ```
 see https://medium.com/analytics-vidhya/getting-started-with-postgresql-using-docker-compose-34d6b808c47c
-
-# Images
-![SettingsDialog](https://raw.githubusercontent.com/OllisGit/OctoPrint-PrintJobHistory/master/wiki-images/settingsdialog-storage.png)
 
 ***
 ## Setup MariaDB/MySQL 
@@ -94,3 +92,5 @@ The Python mysql driver has to be installed for these connections.
 # cd to your active (v)env
 pip(3)? install pymysql
 ```
+# Mockup / Images
+![SettingsDialog](https://raw.githubusercontent.com/OllisGit/OctoPrint-PrintJobHistory/master/wiki-images/settingsdialog-storage.png)
