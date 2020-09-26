@@ -56,14 +56,23 @@ see http://docs.peewee-orm.com/en/latest/peewee/models.html
 - [ ] ...
 
 # How To
-## Setup PostgresDB via docker
+## Setup PostgresDB or mysql via docker
 Use the ```docker-compose.yml``` in the root master branch.
-Execute ```docker-compose up``` to start the database
+
+Execute ```docker-compose up``` to start the **both databases**
+
+Execute ```docker-compose up postgres``` to start **postgres database**
+
+Execute ```docker-compose up mysql``` to start **mysql database**
+
+Execute ```docker-compose down``` to shutdown all databases
+
+
 Connection settings:
 ```
 host = localhost
-port = 5432
-database name = printjobhistory_database
+port = 5432 or 3306
+database name = spoolmanagerdb
 user = Olli
 password = illO
 ```
