@@ -31,13 +31,24 @@ docker-compose run postgres bash
 
 # Install database driver in OctoPrint
 Sometimes the Plugin could not be installed successfully, because the installation of the database driver did not work.
-Then you need to install the python database driver manualy.
+Then you need to install the python database driver manually.
+
+If you use octopi, then navigate to this folder:
+```
+```
+
+
+Execute one of the following commands:
 
 ## postgres
-Postgres use ```psycopg2-binary```
+```
+pip install psycopg2-binary
+```
 
 ## mysql
-mySQL use ```pymysql```
+```
+pip install pymysql
+```
 
 
 
