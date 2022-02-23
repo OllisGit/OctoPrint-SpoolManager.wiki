@@ -19,26 +19,27 @@ Here are some usefull hint how to do it
 In the root folder of the Git-Repository, there is file called ```docker-compose.yml```.
 This file includes two services: ```postgres``` and ```mysql```.
 
-Docker commands for starting/stopping one of the database:
-
-```
-docker-compose up
-
-docker-compose down --volumes
-
-docker-compose run postgres bash
-```
+See https://github.com/OllisGit/OctoPrint-SpoolManager/wiki/Roadmap-to-an-external-Database#how-to
 
 # Install database driver in OctoPrint
 Sometimes the Plugin could not be installed successfully, because the installation of the database driver did not work.
+
+Executing the Button "Test connection" in the plugin settings you can see something like this:
+```
+Postgres driver not installed!
+
+or
+
+MySQL driver not installed!
+```
+
 Then you need to install the python database driver manually.
 
 If you use octopi, then navigate to this folder:
 ```
 ```
 
-
-Execute one of the following commands:
+Execute one of the following commands and restart your OctoPrint-Server:
 
 ## postgres
 ```
